@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.6.7
+
+- Minor dependency cleanups
+
 ## v0.6.6
 
 - Add support for api-platform 5.0
