@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.6.8
+
+- Fix book order listings failing when an Alma order ID contains a slash with
+  newer Symfony versions.
+
 ## v0.6.7
 
 - Minor dependency cleanups
