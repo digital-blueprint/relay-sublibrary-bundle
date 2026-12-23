@@ -38,6 +38,7 @@ use Symfony\Component\Serializer\Attribute\Context;
         ),
         new Get(
             uriTemplate: '/book-orders/{identifier}',
+            requirements: ['identifier' => '.+'],
             openapi: new Operation(
                 tags: ['Sublibrary']
             ),

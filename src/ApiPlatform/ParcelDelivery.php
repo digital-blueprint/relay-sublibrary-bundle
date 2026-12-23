@@ -16,6 +16,7 @@ use Symfony\Component\Serializer\Annotation\Groups;
     operations: [
         new Get(
             uriTemplate: '/parcel-deliveries/{identifier}',
+            requirements: ['identifier' => '.+'],
             openapi: false,
             provider: DummyProvider::class
         ),

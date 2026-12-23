@@ -16,6 +16,7 @@ use Symfony\Component\Serializer\Annotation\Groups;
     operations: [
         new Get(
             uriTemplate: '/event-status-types/{identifier}',
+            requirements: ['identifier' => '.+'],
             openapi: false,
             provider: DummyProvider::class
         ),

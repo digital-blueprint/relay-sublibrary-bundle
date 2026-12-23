@@ -1775,7 +1775,7 @@ class AlmaApi implements LoggerAwareInterface
             $identifierData = explode('-', $poNumber);
 
             // TODO: "o" used to stand for Organization, maybe replace by "l"
-            $identifier = 'o-'.$library->getIdentifier().'-'.urlencode($identifierData[0]);
+            $identifier = 'o-'.$library->getIdentifier().'-'.$identifierData[0];
             $bookOrder->setIdentifier($identifier);
 
             $bookOrder->setOrderStatus($values['PO Line::Status (Active)']);

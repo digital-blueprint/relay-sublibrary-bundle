@@ -18,6 +18,7 @@ use Symfony\Component\Serializer\Attribute\Context;
     operations: [
         new Get(
             uriTemplate: '/delivery-statuses/{identifier}',
+            requirements: ['identifier' => '.+'],
             openapi: false,
             provider: DummyProvider::class
         ),
